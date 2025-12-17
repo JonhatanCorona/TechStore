@@ -13,7 +13,7 @@
     "formik": "^2.4.6",
     "framer-motion": "^12.7.3",
     "js-cookie": "^3.0.5",
-    "next": "15.2.4",
+    "next": "15.2.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "sweetalert2": "^11.19.1",
